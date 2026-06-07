@@ -37,7 +37,7 @@ export default function Layout() {
             <div className="logo-icon">
               <i className="ti ti-leaf" />
             </div>
-            {!collapsed && <span className="logo-text">FinTrak</span>}
+            {!collapsed && <span className="logo-text">FinTrack</span>}
           </div>
 
           <div className="user-block">

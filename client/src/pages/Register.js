@@ -40,7 +40,7 @@ export default function Register() {
           <div className="auth-logo">
             <i className="ti ti-leaf" />
           </div>
-          <span>FinTrak</span>
+          <span>FinTrack</span>
         </div>
         <h1 className="auth-headline">
           Start tracking
@@ -49,7 +49,7 @@ export default function Register() {
         </h1>
         <p className="auth-tagline">
           Join thousands of students and professionals who control their
-          spending with FinTrak.
+          spending with FinTrack.
         </p>
         <div className="auth-features">
           {[
@@ -69,7 +69,7 @@ export default function Register() {
       <div className="auth-right">
         <div className="auth-card">
           <div className="auth-card-title">Create account</div>
-          <div className="auth-card-sub">Set up your FinTrak in seconds</div>
+          <div className="auth-card-sub">Set up your FinTrack in seconds</div>
 
           <div className="auth-field">
             <label>Full Name</label>
