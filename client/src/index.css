@@ -1,0 +1,108 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg-page: #F5F4F0;
+  --bg-white: #ffffff;
+  --bg-dark: #1A1A1A;
+  --bg-dark-2: #242424;
+  --bg-card: #ffffff;
+  --border: #EBEBEB;
+  --border-dark: rgba(255,255,255,0.08);
+  --text-primary: #1A1A1A;
+  --text-secondary: #888888;
+  --text-muted: #BBBBBB;
+  --accent-green: #9FE1CB;
+  --accent-green-dark: #3B6D11;
+  --accent-green-bg: #E8F5E2;
+  --accent-red: #E24B4A;
+  --accent-red-bg: #FCEBEB;
+  --accent-amber: #FAC775;
+  --accent-amber-bg: #FAEEDA;
+  --accent-blue: #5DCAA5;
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, textarea, button {
+  font-family: var(--font-sans);
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D3D1C7; border-radius: 2px; }
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  border: 0.5px solid var(--border);
+  padding: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.15s;
+  font-family: var(--font-sans);
+}
+
+.btn-dark {
+  background: var(--bg-dark);
+  color: #fff;
+}
+
+.btn-dark:hover { background: #333; }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 0.5px solid var(--border);
+}
+
+.btn-ghost:hover { background: var(--bg-page); }
+
+.btn-danger {
+  background: var(--accent-red-bg);
+  color: var(--accent-red);
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.mono { font-family: var(--font-mono); }
+
+.text-green { color: #639922; }
+.text-red { color: var(--accent-red); }
+.text-muted { color: var(--text-secondary); }
+
+.fade-in {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

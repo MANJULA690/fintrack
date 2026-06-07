@@ -1,0 +1,94 @@
+.transactions-page { padding: 24px; }
+
+.filters {
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.filter-group { display: flex; flex-direction: column; gap: 4px; }
+.filter-group label { font-size: 11px; color: #888; font-weight: 500; }
+.filter-group select {
+  padding: 7px 10px;
+  border: 0.5px solid #E0DED8;
+  border-radius: 8px;
+  font-size: 13px;
+  background: #F9F9F7;
+  color: #1A1A1A;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.filter-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.cat-filter-btn {
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 0.5px solid #E0DED8;
+  background: transparent;
+  color: #888;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.15s;
+}
+
+.cat-filter-btn.active {
+  background: #1A1A1A;
+  color: #fff;
+  border-color: #1A1A1A;
+}
+
+.txn-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.txn-table th {
+  font-size: 11px;
+  font-weight: 600;
+  color: #999;
+  text-align: left;
+  padding: 0 12px 10px;
+  border-bottom: 0.5px solid #F0EFE9;
+}
+
+.txn-table td {
+  padding: 11px 12px;
+  border-bottom: 0.5px solid #F5F4F0;
+  vertical-align: middle;
+}
+
+.txn-table tr:last-child td { border-bottom: none; }
+.txn-table tr:hover td { background: #FAFAF8; }
+
+.txn-title { font-size: 13px; font-weight: 500; color: #1A1A1A; }
+.txn-note { font-size: 11px; color: #999; margin-top: 2px; }
+.txn-amt { font-size: 13px; font-weight: 600; }
+.txn-amt.neg { color: #E24B4A; }
+.txn-amt.pos { color: #639922; }
+
+.icon-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #CCC;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: all 0.15s;
+}
+
+.icon-btn:hover { background: #F0EFE9; color: #1A1A1A; }
+.icon-btn.danger:hover { background: #FCEBEB; color: #E24B4A; }

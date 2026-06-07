@@ -1,0 +1,107 @@
+.budgets-page { padding: 24px; }
+
+.budgets-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.left { display: flex; flex-direction: column; gap: 14px; }
+.right { display: flex; flex-direction: column; gap: 14px; }
+
+.set-budget-card .modal-field {
+  margin-bottom: 12px;
+}
+
+.set-budget-card .modal-field label {
+  display: block;
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.set-budget-card .modal-field input,
+.set-budget-card .modal-field select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 0.5px solid #E0DED8;
+  border-radius: 9px;
+  font-size: 13px;
+  background: #F9F9F7;
+  color: #1A1A1A;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  transition: border-color 0.15s;
+}
+
+.set-budget-card .modal-field input:focus,
+.set-budget-card .modal-field select:focus {
+  border-color: #9FE1CB;
+  background: #fff;
+}
+
+.overview-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 0.5px solid #F5F4F0;
+  font-size: 13px;
+  color: #555;
+}
+
+.overview-stat:last-child { border-bottom: none; }
+
+.budget-item { padding: 16px; }
+
+.budget-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.budget-cat-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.budget-emoji { font-size: 18px; }
+.budget-cat-name { font-size: 14px; font-weight: 600; color: #1A1A1A; }
+
+.alert-badge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background: #FCEBEB;
+  color: #E24B4A;
+  font-weight: 500;
+}
+
+.budget-amounts {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.budget-bar-wrap {
+  height: 8px;
+  background: #F0EFE9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.budget-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+@media (max-width: 800px) {
+  .budgets-grid { grid-template-columns: 1fr; }
+}

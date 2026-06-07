@@ -1,0 +1,44 @@
+.stat-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 14px 16px;
+  border: 0.5px solid #EBEBEB;
+}
+
+.stat-card-dark { background: #1A1A1A; }
+
+.stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.stat-label { font-size: 11px; color: #999; font-weight: 500; }
+.stat-label.dark { color: rgba(255,255,255,0.45); }
+
+.stat-value {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.sparkline {
+  display: block;
+  width: 100%;
+  height: 28px;
+  margin-top: 10px;
+}
+
+.stat-badge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.badge-up { background: #FCEBEB; color: #A32D2D; }
+.badge-down { background: #E8F5E2; color: #3B6D11; }
+.badge-good { background: #E8F5E2; color: #3B6D11; }
+.badge-warn { background: #FAEEDA; color: #854F0B; }
+.badge-over { background: #FCEBEB; color: #A32D2D; }
