@@ -1,10 +1,10 @@
-# 💸 FinTrak — Smart Expense Tracker
+# FinTrak — Smart Expense Tracker
 
 A full-stack MERN expense tracker with AI-powered insights, category budgets, visual analytics, and a AI-powered chatbot.
 
 ---
 
-## 🚀 Quick Setup
+## Quick Setup
 
 ### Prerequisites
 
@@ -58,7 +58,7 @@ Open `http://localhost:3000` in your browser — register an account and start t
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 fintrak/
@@ -94,7 +94,7 @@ fintrak/
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature      | Details                                                        |
 | ------------ | -------------------------------------------------------------- |
@@ -108,7 +108,7 @@ fintrak/
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Frontend:** React 18, React Router, Chart.js, Axios
 - **Backend:** Node.js, Express, MongoDB, Mongoose, JWT
@@ -117,7 +117,7 @@ fintrak/
 
 ---
 
-## 🔧 Scripts
+## Scripts
 
 | Command               | Action                          |
 | --------------------- | ------------------------------- |
