@@ -1,4 +1,4 @@
-# FinTrak — Smart Expense Tracker
+# FinTrack — Smart Expense Tracker
 
 A full-stack MERN expense tracker with AI-powered insights, category budgets, visual analytics, and a AI-powered chatbot.
 
@@ -17,7 +17,7 @@ A full-stack MERN expense tracker with AI-powered insights, category budgets, vi
 ### 1. Clone / Extract the project
 
 ```bash
-cd fintrak
+cd fintrack
 ```
 
 ### 2. Install all dependencies
@@ -32,7 +32,7 @@ Create `server/.env` and fill in:
 
 ```
 PORT=5000
-MONGO_URI=mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/fintrak?retryWrites=true&w=majority
+MONGO_URI=mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/fintrack?retryWrites=true&w=majority
 JWT_SECRET=any_random_secret_string_here
 GEMINI_API_KEY=AIza...your_key_here or GROQ_API_KEY=gsk_your_key_here
 CLIENT_URL=http://localhost:3000
@@ -61,7 +61,7 @@ Open `http://localhost:3000` in your browser — register an account and start t
 ## Project Structure
 
 ```
-fintrak/
+fintrack/
 ├── server/                  # Node.js + Express API
 │   ├── models/              # Mongoose schemas (User, Transaction, Budget)
 │   ├── routes/              # REST API routes
